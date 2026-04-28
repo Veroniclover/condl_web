@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConDL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <div class="header">
+    <div class="logo-block">
+      <div class="logo">ConDL</div>
+      <div class="byline">BY PHC-THEGLOCK</div>
+    </div>
+    <div class="version-badge">v1.0</div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="body">
+    <div class="section-label">Select Config</div>
+
+    <div class="toggle-wrap" id="toggleWrap">
+      <div class="toggle-pill" id="togglePill"></div>
+      <button class="toggle-btn active" id="btnNetmod" onclick="selectConfig('netmod')">NetMod</button>
+      <button class="toggle-btn" id="btnRaw" onclick="selectConfig('raw')">Raw</button>
+    </div>
+
+    <button class="pull-btn" id="pullBtn" onclick="pullConfig()">
+      <span class="btn-shine"></span>
+      <span id="pullLabel">PULL CONFIG</span>
+    </button>
+
+    <div class="status" id="status"></div>
+    <div class="raw-panel" id="rawPanel">
+      <div class="raw-panel-header">
+        <span class="raw-panel-title">RAW CONFIG</span>
+        <button class="copy-btn" id="copyBtn" onclick="copyRaw()">COPY</button>
+      </div>
+      <div class="raw-content" id="rawContent"></div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
